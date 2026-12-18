@@ -6,8 +6,8 @@ services:
       RELIC_VM_URL: http://victoria-metrics:8428
       RELIC_VL_URL: http://victoria-logs:9428
   victoria-metrics:
-    image: victoriametrics/victoria-metrics
+    image: docker.io/victoriametrics/victoria-metrics
     ports: ["8428:8428"]
   victoria-logs:
-    image: victoriametrics/victoria-logs
+    image: docker.io/victoriametrics/victoria-logs
     ports: ["9428:9428"]
