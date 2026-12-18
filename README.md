@@ -12,7 +12,7 @@ On `connect`, old-relic tells the agent not to collect those, so they are mostly
 
 ```sh
 cargo run --release -- --vm-url http://localhost:8428 --vl-url http://localhost:9428
-# or: docker compose up   (starts old-relic + VictoriaMetrics + VictoriaLogs)
+# or: docker compose up / podman-compose up   (starts old-relic + VictoriaMetrics + VictoriaLogs)
 ```
 
 Options (all also available as `RELIC_*` env vars, see `--help`): `--listen`, `--vm-url`, `--vl-url`,
